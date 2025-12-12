@@ -1,0 +1,5 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="20" cy="20" r="18" fill="#3B82F6"/>
+  <path d="M15 20C15 17.2386 17.2386 15 20 15C22.7614 15 25 17.2386 25 20C25 22.7614 22.7614 25 20 25C17.2386 25 15 22.7614 15 20Z" fill="white"/>
+  <text x="45" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1F2937">FarCarFix</text>
+</svg>
